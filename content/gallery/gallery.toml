@@ -1,0 +1,16 @@
+layout = "gallery"
+flow = "inline"
+
+[[item]]
+title = "Bumblebee on Sulla"
+subtitle = "11 May, 2025"
+image = "/gallery/g1.webp"
+# link = ""
+tags = ["bees"]
+
+[[item]]
+title = "Megachilid on Centaurea"
+subtitle = "04 Jul, 2025"
+image = "/gallery/g2.webp"
+# link = ""
+tags = ["bees", "flowers"]

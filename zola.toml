@@ -35,6 +35,7 @@ anchors = "on"
 
 nav = [
   { name = "posts", path = "/posts" },
+#  { name = "gallery", path = "/gallery" },
   { name = "tags", path = "/tags" },
 ]
 
@@ -45,8 +46,8 @@ bio = "stories from a mossy place" # name subtitle  of a second thought haver
 avatar = "img/avatar.webp"
 links = [
   { name = "Email", icon = "email", url = "mailto:gaiadfa@tuta.io" },
-  { name = "Telegram", icon = "telegram", url = "https://t.me/gaiahahah" },
-  { name = "ORCiD", icon = "orcid", url = "https://orcid.org/0000-0002-5263-5062" },
+#  { name = "Telegram", icon = "telegram", url = "https://t.me/gaiahahah" },
+#  { name = "ORCiD", icon = "orcid", url = "https://orcid.org/0000-0002-5263-5062" },
   { name = "Letterboxd", icon = "letterboxd", url = "https://boxd.it/2dXg3" },
   { name = "Goodreads", icon = "goodreads", url = "https://www.goodreads.com/user/show/206196277" },
 ]
@@ -57,7 +58,7 @@ color_scheme = "auto" # "auto" | "light" | "dark"
 
 # og_image = "img/og.png" # The default image for social media sharing (Open Graph), a path in static folder or a full URL
 
-footer_copyright = "© 2026 gaiahah"
+footer_copyright = "© 2026 gaiadfa"
 footer_credits = true # Whether to show "Built with zola and serene" in footer
 
 not_found_error_text = "404 Not Found"
